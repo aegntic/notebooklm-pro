@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="notebooklm-pro — NotebookLM Pro for Agent Zero - Advanced conversational research with latest Gemini models (2.5 Pro, 2.5 Flash, Gemini 3)" width="100%" />
+</p>
+
 # NotebookLM Pro - Advanced Research & Analysis
 
 > **Conversational Research with Session-Based RAG and Multi-Source Synthesis**
